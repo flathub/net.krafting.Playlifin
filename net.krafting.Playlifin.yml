@@ -1,6 +1,6 @@
 app-id: net.krafting.Playlifin
 runtime: org.gnome.Platform
-runtime-version: '50'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 command: Playlifin.py
 finish-args:
@@ -33,6 +33,6 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/Krafting/playlifin-gtk
-        tag: 2.6.4
-        commit: af69b1d666fb14fb4cab076fc3be0fc1a2dccae0
+        tag: 2.7.0
+        commit: 7e6c3434c38367890632604c274c9b3aeac9468e
         x-checker-data: {type: git, tag-pattern: '^([\d.]+)$'}
