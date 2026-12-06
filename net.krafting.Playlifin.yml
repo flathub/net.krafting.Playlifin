@@ -33,6 +33,6 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/Krafting/playlifin-gtk
-        tag: 2.7.0
-        commit: 7e6c3434c38367890632604c274c9b3aeac9468e
+        tag: 2.8.2
+        commit: adfd1ceb3e41d393f8950008dfad8d8a23e149dc
         x-checker-data: {type: git, tag-pattern: '^([\d.]+)$'}
